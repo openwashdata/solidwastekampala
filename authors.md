@@ -45,3 +45,19 @@ of Domestic Solid Waste in Kampala City.”
       keywords = {open data,washdata,solid waste,household waste,waste generation,waste composition,Kampala,Uganda},
       version = {1.0.2},
     }
+
+Katukiza A, Niwagaba C, Feni I, Namagembe S, Semiyaga S, Batte A, Manga
+M (2026). “Quantity and composition of domestic solid waste in Kampala
+City as influenced by socioeconomic factors.” *Frontiers in
+Environmental Science*, **14**(2026).
+[doi:10.3389/fenvs.2026.1889921](https://doi.org/10.3389/fenvs.2026.1889921).
+
+    @Article{katukiza_etall:2026,
+      title = {Quantity and composition of domestic solid waste in Kampala City as influenced by socioeconomic factors},
+      author = {Alex Y. Katukiza and Charles B. Niwagaba and Ivan Feni and Shaluwa Namagembe and Swaib Semiyaga and Abubakar Batte and Musa Manga},
+      year = {2026},
+      journal = {Frontiers in Environmental Science},
+      volume = {14},
+      number = {2026},
+      doi = {10.3389/fenvs.2026.1889921},
+    }
