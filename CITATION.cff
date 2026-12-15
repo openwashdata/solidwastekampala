@@ -4,7 +4,8 @@
 # ------------------------------------------------
  
 cff-version: 1.2.0
-message: 'To cite package "solidwastekampala" in publications use:'
+message: If you use this dataset, please cite both the data package and the original
+  article listed under references.
 type: dataset
 license: CC-BY-4.0
 title: 'solidwastekampala: Quantity and Composition of Domestic Solid Waste in Kampala
@@ -46,6 +47,23 @@ authors:
 - family-names: Manga
   given-names: Musa
   orcid: https://orcid.org/0000-0002-3317-7318
+repository-code: https://github.com/openwashdata/solidwastekampala
+url: https://openwashdata.github.io/solidwastekampala/
+date-released: '2026-09-23'
+contact:
+- family-names: Schöbitz
+  given-names: Lars
+  email: lars@lse.de
+  orcid: https://orcid.org/0000-0003-2196-5015
+keywords:
+- open data
+- washdata
+- solid waste
+- household waste
+- waste generation
+- waste composition
+- Kampala
+- Uganda
 references:
 - type: article
   title: Quantity and composition of domestic solid waste in Kampala City as influenced
@@ -66,26 +84,8 @@ references:
   - family-names: Manga
     given-names: Musa
   journal: Frontiers in Environmental Science
-  volume: '14'
   year: '2026'
+  volume: '14'
+  issue: '2026'
   doi: 10.3389/fenvs.2026.1889921
-  issn: 2296-665X
-  url: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1889921
-repository-code: https://github.com/openwashdata/solidwastekampala
-url: https://openwashdata.github.io/solidwastekampala/
-date-released: '2026-09-23'
-contact:
-- family-names: Schöbitz
-  given-names: Lars
-  email: lars@lse.de
-  orcid: https://orcid.org/0000-0003-2196-5015
-keywords:
-- open data
-- washdata
-- solid waste
-- household waste
-- waste generation
-- waste composition
-- Kampala
-- Uganda
 
